@@ -19,8 +19,7 @@ A simple calculator built with HTML, CSS, and JavaScript for performing basic ar
 3. Open `index.html` in a web browser to view the calculator.
 
 ## Preview
-Insert a screenshot or GIF of the calculator below:
 
 ![Calculator Preview](preview.png)
 
-*Replace `path/to/your/preview-image.png` with the actual path or URL after uploading the image.*
+Built by Mj
